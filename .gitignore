@@ -1,0 +1,50 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# Credentials and secrets
+credentials.json
+token.pickle
+*.key
+*.pem
+.env
+.env.*
+
+# Logs
+logs/
+*.log
+quote_agent.log
+
+# Database
+*.db
+quotes.db
+
+# PDF files (generated files)
+*.pdf
+freight_quote.pdf
+test_quote.pdf
+
+# Runtime data
+last_run.json
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Test files (optional - if you don't want to push test files)
+test_*.py
+*_test.py
